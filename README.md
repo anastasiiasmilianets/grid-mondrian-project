@@ -12,7 +12,7 @@ A digital recreation of Piet Mondrian's iconic abstract art using modern CSS tec
     * **Box Model**: Handling borders and gaps to create the signature thick black lines.
 
 ## 🚀 Live Demo
-[View Mondrian Project Live]()
+[View Mondrian Project Live](https://anastasiiasmilianets.github.io/grid-mondrian-project/)
 
 ---
 *Trainee Web Developer | Transitioning from Law to Tech | Based in Rijeka, Croatia 🇭🇷*
